@@ -1,0 +1,1267 @@
+<!-- Floren Portfolio - Home -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Floren | Student Portfolio</title>
+<meta content="Portfolio of Floren - A student explorer of human languages and machine code." name="description"/>
+<!-- Google Fonts: Outfit for Display, Inter for Body -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#6063ee",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fffbff",
+                    "on-secondary-fixed-variant": "#6900b3",
+                    "tertiary-fixed": "#e0e3e5",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f8f9ff",
+                    "surface-tint": "#494bd6",
+                    "on-tertiary-fixed-variant": "#444749",
+                    "background": "#f8f9ff",
+                    "primary-fixed-dim": "#c0c1ff",
+                    "primary": "#4648d4",
+                    "tertiary": "#595c5e",
+                    "inverse-primary": "#c0c1ff",
+                    "primary-fixed": "#e1e0ff",
+                    "on-primary-fixed": "#07006c",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-container-low": "#eff4ff",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#464554",
+                    "outline": "#767586",
+                    "outline-variant": "#c7c4d7",
+                    "on-background": "#0b1c30",
+                    "inverse-on-surface": "#eaf1ff",
+                    "inverse-surface": "#213145",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#f0dbff",
+                    "on-tertiary-container": "#fbfdff",
+                    "surface-dim": "#cbdbf5",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#c4c7c9",
+                    "on-primary-container": "#fffbff",
+                    "surface": "#f8f9ff",
+                    "on-primary-fixed-variant": "#2f2ebe",
+                    "secondary-fixed-dim": "#ddb7ff",
+                    "on-secondary-fixed": "#2c0051",
+                    "secondary": "#8127cf",
+                    "surface-container-high": "#dce9ff",
+                    "on-surface": "#0b1c30",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#9c48ea",
+                    "surface-container": "#e5eeff",
+                    "tertiary-container": "#727577",
+                    "on-tertiary-fixed": "#191c1e",
+                    "surface-variant": "#d3e4fe"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "stack-lg": "64px",
+                    "container-max": "1200px",
+                    "stack-sm": "16px",
+                    "margin-desktop": "64px",
+                    "stack-md": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Outfit"],
+                    "display": ["Outfit"],
+                    "headline-lg": ["Outfit"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Outfit"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "display": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(99, 102, 241, 0.05);
+        }
+
+        .gradient-mesh {
+            background-color: #f8f9ff;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(96, 99, 238, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(129, 39, 207, 0.1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(96, 99, 238, 0.1) 0px, transparent 50%),
+                radial-gradient(at 0% 100%, rgba(129, 39, 207, 0.15) 0px, transparent 50%);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .scroll-indicator {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+
+        .progress-bar-fill {
+            transition: width 1.5s cubic-bezier(0.65, 0, 0.35, 1);
+        }
+
+        /* Hide scrollbar but keep functionality */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden gradient-mesh min-h-screen selection:bg-primary-fixed selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-white/20 shadow-sm transition-all duration-300 h-16 flex items-center">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full flex justify-between items-center">
+<span class="font-display text-headline-md text-primary tracking-tight cursor-pointer hover:opacity-80 transition-all duration-300 active:scale-95">Floren</span>
+<!-- Desktop Links -->
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-label-md transition-colors" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-label-md" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-label-md" href="#journey">Journey</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-label-md" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-label-md" href="#showcase">Showcase</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-label-md" href="#contact">Contact</a>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col justify-center items-center pt-24 pb-stack-lg px-margin-mobile" id="home">
+
+<div class="max-w-4xl text-center space-y-stack-sm reveal">
+<div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md mb-4 border border-primary/20">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                    High School Student &amp; Language Learner
+                </div>
+<h1 class="font-display text-headline-lg-mobile md:text-display text-on-background leading-tight">
+                    Learning the Languages of <br/>
+<span class="text-primary">Humans and Machines.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Exploring the intersection of linguistics and technology. Bridging the gap between global communication and digital innovation.
+                </p>
+<div class="pt-8 flex flex-col sm:flex-row gap-4 justify-center">
+<a class="px-8 py-4 bg-primary text-on-primary rounded-xl font-label-md text-label-md shadow-lg shadow-primary/20 hover:-translate-y-1 hover:shadow-xl transition-all active:scale-95 text-center" href="#showcase">
+                        View Showcase
+                    </a>
+<a class="px-8 py-4 glass-card text-primary rounded-xl font-label-md text-label-md hover:bg-white/40 transition-all active:scale-95 text-center" href="#about">
+                        About Me
+                    </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 scroll-indicator text-on-surface-variant/40">
+<span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-stack-lg px-margin-mobile" id="about">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-stack-md items-center">
+<div class="reveal">
+<div class="relative w-full aspect-square rounded-[2rem] overflow-hidden glass-card p-4">
+<div class="w-full h-full rounded-2xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic portrait of a young high school student with a curious expression, sitting in a modern, naturally lit library. He is surrounded by both physical books in various languages and a sleek laptop showing snippets of HTML code. The atmosphere is bright, focused, and scholarly, with a soft blur in the background suggesting a depth of field typical of professional photography. The color palette features soft indigos and warm whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtm5Yc_77aP8dGCyKmke5XEP4lejBGY5nua2NahbTeFokilq80j1Cojtj381tNnO2OkN1R2oicGw0x3BSuqb2LJaE-evfu6UNkrpmBg5cw7-pno5-Mjv5J3-EH5Q2HHowDUdUunrMcUgzOuVaa19bvhknmZl2e6hGBSXnP2bRhCGDSVktcvgGgZ9BCctyUdquCTnXoEOiIqwIjDBC0mtTlSnLICwV_7m_pA_SqC2T3OQ_6k69LEsJv1YBfi11f3gcklKcRq-NzFvh5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent mix-blend-overlay"></div>
+</div>
+</div>
+</div>
+<div class="space-y-stack-sm reveal" style="transition-delay: 200ms;">
+<h2 class="font-display text-headline-lg text-primary">A Story of Discovery</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Hi, I'm Floren. I'm currently navigating the exciting challenges of high school while diving deep into the worlds of linguistics and computer science. 
+                    </p>
+<p class="text-body-md text-on-surface-variant">
+                        My journey began with a curiosity about how we communicate. Whether it's mastering the nuances of English and German or structuring digital experiences with HTML and CSS, I find beauty in the logic and structure of languages. My goal is to become a bridge between cultures and technologies, creating tools that make the world feel a little smaller and more connected.
+                    </p>
+<div class="flex gap-4">
+<div class="flex flex-col">
+<span class="font-display text-headline-md text-primary">2+</span>
+<span class="text-label-sm text-on-surface-variant">Languages</span>
+</div>
+<div class="w-[1px] h-12 bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="font-display text-headline-md text-primary">10+</span>
+<span class="text-label-sm text-on-surface-variant">Small Projects</span>
+</div>
+<div class="w-[1px] h-12 bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="font-display text-headline-md text-primary">1</span>
+<span class="text-label-sm text-on-surface-variant">Vision</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Journey Timeline -->
+<section class="py-stack-lg bg-surface-container-low/30 px-margin-mobile" id="journey">
+<div class="max-w-3xl mx-auto text-center mb-stack-md reveal">
+<h2 class="font-display text-headline-lg text-on-background">Learning Journey</h2>
+<p class="text-on-surface-variant mt-2">The path of a lifelong learner.</p>
+</div>
+<div class="max-w-2xl mx-auto relative reveal" style="transition-delay: 100ms;">
+<!-- Vertical Line -->
+<div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary/50 via-primary to-primary/50 -translate-x-1/2"></div>
+<!-- Milestone 1 -->
+<div class="relative mb-stack-md flex items-center md:justify-start">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-lg shadow-primary/30 z-10 border-4 border-background">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">translate</span>
+</div>
+<div class="ml-20 md:ml-0 md:mr-auto md:w-[45%] glass-card p-6 rounded-2xl">
+<h4 class="font-headline-md text-headline-md text-primary">English Proficiency</h4>
+<p class="text-label-sm text-on-surface-variant mb-2">2022 - Present</p>
+<p class="text-body-md">Mastering professional and creative communication in my first foreign language.</p>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="relative mb-stack-md flex items-center justify-end">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-on-secondary shadow-lg shadow-secondary/30 z-10 border-4 border-background">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">language</span>
+</div>
+<div class="ml-20 md:ml-0 md:w-[45%] glass-card p-6 rounded-2xl">
+<h4 class="font-headline-md text-headline-md text-secondary">German Studies</h4>
+<p class="text-label-sm text-on-surface-variant mb-2">2023 - Present</p>
+<p class="text-body-md">Exploring the structural elegance of the German language and culture.</p>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="relative mb-stack-md flex items-center md:justify-start">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-lg shadow-primary-container/30 z-10 border-4 border-background">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">code</span>
+</div>
+<div class="ml-20 md:ml-0 md:mr-auto md:w-[45%] glass-card p-6 rounded-2xl">
+<h4 class="font-headline-md text-headline-md text-primary-container">HTML &amp; CSS Foundations</h4>
+<p class="text-label-sm text-on-surface-variant mb-2">Late 2023</p>
+<p class="text-body-md">Started translating ideas into visual structures through web markup and styling.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-stack-lg px-margin-mobile" id="skills">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-12">
+<!-- Language Skills -->
+<div class="space-y-stack-sm reveal">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">public</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Human Languages</h3>
+</div>
+<div class="space-y-6">
+<div class="skill-item">
+<div class="flex justify-between mb-2">
+<span class="font-label-md text-label-md">English (B2/C1)</span>
+<span class="text-primary font-bold">85%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="progress-bar-fill h-full bg-primary rounded-full" data-width="85%" style="width: 0%"></div>
+</div>
+</div>
+<div class="skill-item">
+<div class="flex justify-between mb-2">
+<span class="font-label-md text-label-md">German (A2)</span>
+<span class="text-primary font-bold">40%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="progress-bar-fill h-full bg-primary rounded-full" data-width="40%" style="width: 0%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Tech Skills -->
+<div class="space-y-stack-sm reveal" style="transition-delay: 200ms;">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-3xl">terminal</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Machine Languages</h3>
+</div>
+<div class="space-y-6">
+<div class="skill-item">
+<div class="flex justify-between mb-2">
+<span class="font-label-md text-label-md">HTML5 Semantic Structure</span>
+<span class="text-secondary font-bold">90%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="progress-bar-fill h-full bg-secondary rounded-full" data-width="90%" style="width: 0%"></div>
+</div>
+</div>
+<div class="skill-item">
+<div class="flex justify-between mb-2">
+<span class="font-label-md text-label-md">CSS3 &amp; Responsive Design</span>
+<span class="text-secondary font-bold">75%</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="progress-bar-fill h-full bg-secondary rounded-full" data-width="75%" style="width: 0%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Showcase Carousel -->
+<section class="py-stack-lg bg-surface-container-low/20 overflow-hidden" id="showcase">
+<div class="max-w-container-max mx-auto px-margin-mobile mb-stack-md flex justify-between items-end">
+<div class="reveal">
+<h2 class="font-display text-headline-lg text-on-background">Learning Showcase</h2>
+<p class="text-on-surface-variant">Realizing concepts into visual projects.</p>
+</div>
+<div class="flex gap-2 reveal">
+<button class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all active:scale-90" id="prevBtn">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all active:scale-90" id="nextBtn">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-stack-md overflow-x-auto px-margin-mobile no-scrollbar scroll-smooth snap-x" id="carousel">
+<!-- Project 1 -->
+<div class="snap-center shrink-0 w-[300px] md:w-[400px] glass-card rounded-3xl overflow-hidden group hover:-translate-y-2 transition-transform duration-500">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A clean and modern website landing page for a fictional bakery. The UI features soft pastel colors, elegant serif typography, and high-quality images of pastries. The layout is minimalist with a focus on negative space and smooth transitions. Designed with a light-mode aesthetic, featuring indigo and soft pink accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnyYSYVPMHmXF-WyM3VxRIMUSdDJ9j_WC813bFnk-LsSXSGcAmVq1b_fXfp62d3uDNF1jtIvr98lCj0bZdbFJm84RNVrOfvN5DMIDxP7GM7igCLQWP3sbz9UcPctmkL0hnN3Qk92KzB1MtdWONnDc3MXbgFsX-FGf6OM6tLC-adEqBX_MTvAckLteGyhgMjjDAfqFj40iZ3bLihwQSeRHoxJA5j6rZz-L7FYBTFDBCt-aoxyGSYiMmJaUZshJR3myBdlCAdMRUXQlz"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-label-sm font-label-md text-primary">Web Design</div>
+</div>
+<div class="p-6 space-y-4">
+<h4 class="font-headline-md text-headline-md">Sweet Delights Landing</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-label-sm">HTML</span>
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-label-sm">CSS Flexbox</span>
+</div>
+<p class="text-body-md text-on-surface-variant line-clamp-2">A responsive landing page concept for a local boutique bakery, focusing on visual storytelling.</p>
+<div class="flex gap-4 pt-2">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-lg text-label-md hover:opacity-90 transition-opacity">Demo</button>
+<button class="flex-1 py-2 border border-outline-variant rounded-lg text-label-md hover:bg-surface transition-colors">Code</button>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="snap-center shrink-0 w-[300px] md:w-[400px] glass-card rounded-3xl overflow-hidden group hover:-translate-y-2 transition-transform duration-500">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sophisticated language learning dashboard UI design. The interface shows progress charts, vocabulary cards, and a daily goal tracker. The style is ultra-minimalist, using a glassmorphic look with frosted glass panels over a soft blue and purple mesh gradient. Typography is crisp and modern using a clean sans-serif font." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi1oWj1k6dwd5ZqfoIIKjjj7IKOywptca8V3-0PtSURfMFi2EKI8fxm2R0z1Y2EBzHdmb6JHjQVrnhQUsqkdwOqMHBmmFU8R2NYtQnV91p9aqUkXNRUakGH5toybjgIpxCkuWUFLu-TP9nzaUdJkgnbVWf_HHI7LHbCoyzH315pnZjIywAFKWOkK2R_gOsIR1vS9w1LbF4kM_cP--MfHfCIJymEvwyPekn2o4-ely8XytzSIGqx3pSdbtR_WDPylMwXYMB2khbBjaO"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-label-sm font-label-md text-secondary">App Concept</div>
+</div>
+<div class="p-6 space-y-4">
+<h4 class="font-headline-md text-headline-md">Linguist Dashboard</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary/10 text-secondary rounded-full text-label-sm">CSS Grid</span>
+<span class="px-3 py-1 bg-secondary/10 text-secondary rounded-full text-label-sm">Glassmorphism</span>
+</div>
+<p class="text-body-md text-on-surface-variant line-clamp-2">Exploring complex layouts and transparency effects in a productivity dashboard for polyglots.</p>
+<div class="flex gap-4 pt-2">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-lg text-label-md hover:opacity-90 transition-opacity">Demo</button>
+<button class="flex-1 py-2 border border-outline-variant rounded-lg text-label-md hover:bg-surface transition-colors">Code</button>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="snap-center shrink-0 w-[300px] md:w-[400px] glass-card rounded-3xl overflow-hidden group hover:-translate-y-2 transition-transform duration-500">
+<div class="h-56 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A personal blog template for students, featuring a grid of articles with clean headers and subtle hover states. The design is airy and spacious, emphasizing readability. It uses a sophisticated palette of indigo, white, and cool grays, fitting a high-end educational aesthetic. The UI looks lightweight and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3y4gL9A5icc5YU4hhuoSQcyCC6i-O7PTU49JTFpaQ7Lnoca2Xok-4hf6xlYZSQ5gV2fBRWaqKw-p_fz79yzjX8DZgcyqNdLR6G5uD0-zF94Kct1hq2jvbOo13UFTKx5JIWkl3Wq0QvQTkii0d91dmTMl7YRQyGNXXTiXjGYGk7GWAWKCC2K5Zhy-afyTrkKewLlw3rtQ_QPKMcv_mGHzRNgTolarddhSg02upe8fqQ2K6HC9wuwE_hAc86bQggOhjeWnb5eIc7sBJ"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-label-sm font-label-md text-primary">Template</div>
+</div>
+<div class="p-6 space-y-4">
+<h4 class="font-headline-md text-headline-md">Scholar Blog Theme</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-label-sm">Responsive</span>
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-label-sm">SEO Ready</span>
+</div>
+<p class="text-body-md text-on-surface-variant line-clamp-2">A minimal blog theme designed for students to document their learning journey and thoughts.</p>
+<div class="flex gap-4 pt-2">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-lg text-label-md hover:opacity-90 transition-opacity">Demo</button>
+<button class="flex-1 py-2 border border-outline-variant rounded-lg text-label-md hover:bg-surface transition-colors">Code</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Goals Section -->
+<section class="py-stack-lg px-margin-mobile">
+<div class="max-w-container-max mx-auto">
+<div class="glass-card rounded-[2.5rem] p-stack-md flex flex-col md:flex-row items-center gap-12 reveal">
+<div class="flex-1 space-y-4">
+<h2 class="font-display text-headline-lg text-primary">Future Horizons</h2>
+<p class="text-body-lg text-on-surface-variant">The journey doesn't end here. These are the milestones I'm currently working towards.</p>
+<div class="flex flex-wrap gap-3 pt-4">
+<div class="flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container border border-outline-variant hover:border-primary transition-colors cursor-default group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">javascript</span>
+<span class="font-label-md text-label-md">JavaScript Mastery</span>
+</div>
+<div class="flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container border border-outline-variant hover:border-primary transition-colors cursor-default group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">cloud_sync</span>
+<span class="font-label-md text-label-md">React Framework</span>
+</div>
+<div class="flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container border border-outline-variant hover:border-primary transition-colors cursor-default group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">school</span>
+<span class="font-label-md text-label-md">Computer Science Degree</span>
+</div>
+<div class="flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container border border-outline-variant hover:border-primary transition-colors cursor-default group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">work</span>
+<span class="font-label-md text-label-md">Front-End Developer Role</span>
+</div>
+</div>
+</div>
+<div class="hidden md:block w-72 h-72">
+
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-md bg-surface-container-lowest border-t border-outline-variant" id="contact">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-sm">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-display text-headline-md text-primary">Floren</span>
+<p class="font-body-md text-label-sm text-on-surface-variant">© 2024 Floren. Built with Modern Minimalism.</p>
+</div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 inline-block hover:-translate-y-1" href="#">
+<span class="font-body-md text-label-sm font-semibold">LinkedIn</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 inline-block hover:-translate-y-1" href="#">
+<span class="font-body-md text-label-sm font-semibold">GitHub</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 inline-block hover:-translate-y-1" href="#">
+<span class="font-body-md text-label-sm font-semibold">Instagram</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 inline-block hover:-translate-y-1" href="mailto:hello@floren.me">
+<span class="font-body-md text-label-sm font-semibold">Email</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Skill bar animation on visibility
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const fills = entry.target.querySelectorAll('.progress-bar-fill');
+                    fills.forEach(fill => {
+                        fill.style.width = fill.getAttribute('data-width');
+                    });
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('#skills').forEach(el => skillObserver.observe(el));
+
+        // Carousel controls
+        const carousel = document.getElementById('carousel');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+
+        nextBtn.addEventListener('click', () => {
+            carousel.scrollBy({ left: 350, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+            carousel.scrollBy({ left: -350, behavior: 'smooth' });
+        });
+
+        // Simple smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'shadow-md');
+                nav.classList.remove('h-16');
+                nav.classList.add('h-14');
+            } else {
+                nav.classList.remove('py-2', 'shadow-md');
+                nav.classList.add('h-16');
+                nav.classList.remove('h-14');
+            }
+        });
+    </script>
+</body></html>
+
+<!-- PRD Website Portofolio Floren -->
+# Product Requirements Document (PRD) - Floren's Portfolio Website
+
+**Version:** 1.0  
+**Status:** Draft  
+**Owner:** Floren  
+**Role:** Senior Product Manager & Senior UI/UX Designer
+
+---
+
+## 1. Ringkasan Produk
+Sebuah website portofolio pribadi satu halaman (Single Page Application) yang dirancang untuk membangun identitas digital bagi Floren, seorang siswa SMA yang berdedikasi. Website ini mengintegrasikan narasi pembelajaran bahasa asing (Inggris & Jerman) dengan perkembangan teknis di bidang Web Development (HTML & CSS).
+
+## 2. Tujuan Produk
+*   **Identitas Digital:** Memberikan kesan pertama yang profesional dan modern bagi pengunjung.
+*   **Dokumentasi:** Menampilkan progres pembelajaran bahasa dan pemrograman secara terstruktur.
+*   **Showcase:** Memamerkan hasil karya HTML & CSS yang telah dipelajari.
+*   **Networking:** Memudahkan recruiter, guru, atau komunitas untuk menghubungi Floren.
+
+## 3. Target Pengguna
+1.  **Recruiter/Potential Employers:** Mencari bakat muda yang memiliki inisiatif belajar tinggi.
+2.  **Pendidik/Guru:** Melihat pencapaian akademik dan ekstrakurikuler.
+3.  **Komunitas Developer:** Rekan belajar di bidang Front-end.
+4.  **Teman & Keluarga:** Mengenal minat dan perjalanan Floren lebih dekat.
+
+## 4. User Persona
+*   **Nama:** Alex (Junior Talent Scout)
+*   **Kebutuhan:** Mencari kandidat magang yang memiliki kemauan belajar (growth mindset) dan kemampuan dasar teknis.
+*   **Pain Points:** Sulit menemukan portofolio yang jujur menceritakan "proses belajar" bukan hanya "hasil akhir".
+
+## 5. User Journey
+1.  **Landing:** User masuk melalui link di media sosial atau resume.
+2.  **Discovery:** User membaca Headline di Hero section dan mulai tertarik dengan profil Floren.
+3.  **Validation:** User melihat Learning Journey dan Skills untuk memvalidasi dedikasi Floren.
+4.  **Proof of Work:** User mengeksplorasi Learning Showcase (Slider) untuk melihat kode nyata.
+5.  **Conversion:** User menghubungi Floren melalui section Contact.
+
+## 6. Sitemap (Single Page)
+*   `#hero`
+*   `#about`
+*   `#journey`
+*   `#skills`
+*   `#showcase`
+*   `#goals`
+*   `#contact`
+
+## 7. Struktur Landing Page & Detail Section
+
+### 7.1 Hero Section
+*   **Content:** Nama "Floren", Headline inspiratif, Subheadline perkenalan singkat.
+*   **CTA:** Button "Lihat Portofolio" (scroll ke showcase) & "Hubungi Saya" (scroll ke contact).
+*   **Visual:** Latar belakang gradien lembut dengan efek Glassmorphism.
+
+### 7.2 About Me
+*   **Narrative:** Cerita sebagai siswa SMA yang aktif belajar bahasa (Inggris & Jerman) serta coding (HTML & CSS).
+*   **Tone:** Personal, rendah hati, namun ambisius.
+
+### 7.3 Learning Journey (Timeline)
+*   **Format:** Vertical atau Horizontal Timeline.
+*   **Milestones:** Awal belajar bahasa, proyek HTML pertama, target masa depan.
+
+### 7.4 Skills
+*   **Language:** English & German (Level Indicator: Progress Bar/Badge).
+*   **Tech:** HTML & CSS (Level Indicator: Progress Bar/Badge).
+
+### 7.5 Learning Showcase (Slider/Carousel)
+*   **Interaction:** Slider modern dengan navigasi panah atau dots.
+*   **Cards:** Thumbnail, Judul, Deskripsi, Tech Stack (HTML/CSS), Link Demo & Source Code.
+
+### 7.6 Goals
+*   **Focus:** Target kefasihan bahasa dan penguasaan JavaScript/React untuk menjadi Front-End Developer.
+
+### 7.7 Contact & Footer
+*   **Channels:** Email, Instagram, GitHub, LinkedIn.
+*   **Footer:** Copyright © 2024 Floren. Made with passion.
+
+## 8. Functional Requirements
+*   Navigation smooth scroll ke setiap section.
+*   Slider/Carousel yang berfungsi dengan baik (Touch & Click).
+*   Form contact atau link sosial media yang valid.
+*   Indikator progres skill yang dinamis saat di-scroll.
+
+## 9. Non-Functional Requirements
+*   **Performance:** LCP < 2.5s.
+*   **Responsive:** Optimal di Mobile, Tablet, dan Desktop.
+*   **Aesthetics:** Mengikuti gaya desain Apple/Vercel (Minimalis & Premium).
+
+## 10. UI/UX Guidelines & Design System
+*   **Style:** Minimalis, Clean, Glassmorphism, Rounded Corners (16px - 24px).
+*   **Color Palette:** White (#FFFFFF), Soft Gray (#F8F9FA), Pastel Blue (#A0C4FF), Pastel Purple (#BDB2FF), Gradient Accents.
+*   **Typography:** Primary: *Outfit* atau *Inter* (Sans-serif).
+*   **Icons:** Lucide Icons atau Phosphor Icons (Line style).
+*   **Animations:** Fade-in, Slide-up, Hover Scale (untuk cards), Scroll Reveal.
+
+## 11. Tech Stack Recommendation
+*   **HTML5 & CSS3** (Wajib untuk showcase).
+*   **Tailwind CSS** (Untuk styling cepat dan modern).
+*   **JavaScript (Vanilla)** (Untuk slider dan scroll animations).
+*   **Google Fonts** (Outfit/Inter).
+
+## 12. SEO & Accessibility
+*   Semantic HTML tags (`<section>`, `<article>`, `<nav>`).
+*   Alt text pada setiap image/thumbnail.
+*   Contrast ratio minimal 4.5:1 untuk teks.
+
+---
+**Kesimpulan:** Website ini dirancang bukan hanya sebagai resume, tetapi sebagai narasi pertumbuhan seorang pembelajar sepanjang hayat.
+
+<!-- Design System -->
+# Product Requirements Document (PRD) - Floren's Portfolio Website v2.0
+
+**Version:** 2.0  
+**Status:** Draft  
+**Owner:** Floren  
+**Role:** Senior Product Manager, Senior UI/UX Designer, & Senior Front-End Architect
+
+---
+
+## 1. Executive Summary
+Sebuah website portofolio pribadi satu halaman yang dirancang untuk membangun identitas digital bagi Floren, seorang siswa SMA yang sedang mempersiapkan diri menjadi **Chef di kapal pesiar (Cruise Ship Chef)**. Website ini mengintegrasikan narasi keahlian kuliner dengan kemampuan teknis Web Development (HTML & CSS), menciptakan profil unik yang modern dan profesional.
+
+## 2. Product Vision
+Menjadi platform representasi diri yang memadukan seni kuliner dengan teknologi, menunjukkan dedikasi Floren dalam belajar dan berkembang di berbagai disiplin ilmu untuk meraih karier internasional.
+
+## 3. Product Goals
+*   **Identitas Digital:** Memperkenalkan Floren sebagai calon Chef profesional yang melek teknologi.
+*   **Showcase Kemampuan:** Menampilkan hasil belajar HTML/CSS dan progres kemampuan kuliner secara visual.
+*   **Narasi Karier:** Menceritakan ambisi bekerja di kapal pesiar internasional.
+*   **Networking:** Memudahkan interaksi dengan recruiter, sekolah kuliner, dan komunitas developer.
+
+## 4. Target Users & User Persona
+1.  **Recruiter Kapal Pesiar:** Mencari kandidat yang berdedikasi, disiplin, dan memiliki keterampilan tambahan (multitalenta).
+2.  **Lembaga Pelatihan Kuliner:** Melihat portofolio bakat muda.
+3.  **Komunitas Developer:** Rekan belajar di bidang Front-end.
+
+**Persona:** *Captain Miller (Talent Acquisition Specialist)* – Mencari kru muda yang memiliki inisiatif tinggi, mampu berkomunikasi dengan baik, dan memiliki dokumentasi perjalanan belajar yang rapi.
+
+## 5. Sitemap (Single Page)
+*   `#hero`
+*   `#about`
+*   `#career-goals`
+*   `#skills` (Culinary & Technical)
+*   `#showcase` (Web Projects)
+*   `#journey`
+*   `#future-goals`
+*   `#contact`
+
+## 6. Landing Page Structure
+
+### 6.1 Hero Section
+*   **Content:** Nama "Floren", Headline: "Aspiring Cruise Ship Chef & Web Enthusiast", Subheadline: "Siswa SMA yang berdedikasi mengejar cita-cita kuliner di samudera luas sambil menguasai teknologi web."
+*   **CTA:** "Lihat Portofolio" & "Tentang Saya".
+*   **Visual:** Latar belakang elegan dengan aksen Oranye hangat (mewakili api dapur/semangat) dan Navy Blue (samudera/profesional).
+
+### 6.2 About Me
+*   **Narrative:** Cerita tentang minat besar di dunia kuliner, hobi memasak, dan tantangan baru mempelajari coding sebagai nilai tambah kompetitif.
+
+### 6.3 Career Goals & Future Roadmap
+*   **Focus:** Menjadi Chef di kapal pesiar internasional, menguasai manajemen dapur, dan tetap relevan di dunia digital.
+
+### 6.4 Skills (Hybrid Model)
+*   **Culinary:** Food Prep, Kitchen Hygiene, Teamwork, Creativity.
+*   **Technical:** HTML5, CSS3, Responsive Design.
+*   **Indicator:** Modern progress bars atau badges dengan desain minimalis.
+
+### 6.5 Learning Showcase (The Focus)
+*   **Interaction:** Slider/Carousel modern menggunakan Swiper.js.
+*   **Cards:** Mockup proyek, judul, tech stack, link demo, dan source code.
+
+### 6.6 Learning Journey (Timeline)
+*   **Milestones:** Proyek HTML pertama, pelatihan memasak pertama, target belajar JavaScript/React.
+
+## 7. Design System (Lumina v2)
+*   **Color Palette:**
+    *   Primary: Navy Blue (#1e293b) - Profesionalisme/Samudera.
+    *   Accent: Warm Orange (#f97316) - Semangat Kuliner/Energi.
+    *   Surface: White (#ffffff) & Light Gray (#f8fafc).
+*   **Typography:** Outfit (Primary) & Inter (Body).
+*   **Style:** Minimalis, Clean, Rounded Corners (12px), Glassmorphism pada navbar dan cards.
+
+## 8. Functional Requirements
+*   Sticky Navigation dengan smooth scrolling.
+*   Interactive Carousel untuk proyek showcase.
+*   Hover effects yang responsif (scale/shadow transitions).
+*   Form kontak yang tervalidasi.
+
+## 9. Tech Stack Recommendation
+*   **Frontend:** HTML5, CSS3 (Tailwind CSS), Vanilla JavaScript.
+*   **Libraries:** AOS (Animate on Scroll), Swiper.js (Slider), Lucide Icons.
+
+## 10. Future Development
+*   Integrasi galeri foto hasil masakan (Cooking Gallery).
+*   Dark mode toggle.
+*   Implementasi React/Next.js untuk performa lebih tinggi.
+
+---
+**Kesimpulan:** Website ini bertransformasi dari sekadar portofolio sekolah menjadi aset profesional yang strategis untuk karier global Floren.
+
+
+<!-- PRD Website Portofolio Floren v2.0 -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FLOREN | Nautical Excellence in Culinary &amp; Code</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#5d1900",
+                        "outline": "#74777f",
+                        "on-primary-fixed-variant": "#2c486b",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1a1c1e",
+                        "surface-container-highest": "#e3e2e5",
+                        "on-background": "#1a1c1e",
+                        "surface-container-high": "#e9e8eb",
+                        "culinary-amber": "#F7B538",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#000c1e",
+                        "tertiary-container": "#3d1701",
+                        "outline-variant": "#c3c6cf",
+                        "primary-fixed": "#d3e3ff",
+                        "surface-container": "#eeedf1",
+                        "surface-tint": "#456084",
+                        "on-secondary-fixed-variant": "#832600",
+                        "on-secondary-fixed": "#390c00",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#faf9fc",
+                        "inverse-primary": "#adc8f2",
+                        "surface-container-low": "#f4f3f6",
+                        "background": "#faf9fc",
+                        "tertiary-fixed-dim": "#fdb792",
+                        "primary-fixed-dim": "#adc8f2",
+                        "on-tertiary-fixed": "#331100",
+                        "surface-dim": "#dad9dd",
+                        "on-surface-variant": "#43474e",
+                        "surface-variant": "#e3e2e5",
+                        "secondary-fixed": "#ffdbd0",
+                        "ocean-deep": "#001B35",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#002344",
+                        "on-tertiary": "#ffffff",
+                        "glass-fill": "rgba(255, 255, 255, 0.7)",
+                        "on-error": "#ffffff",
+                        "tertiary": "#1b0600",
+                        "sea-foam": "#F0F4F8",
+                        "inverse-on-surface": "#f1f0f3",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#6a3a1f",
+                        "tertiary-fixed": "#ffdbca",
+                        "on-primary-container": "#708bb2",
+                        "secondary": "#ab3500",
+                        "inverse-surface": "#2f3033",
+                        "secondary-fixed-dim": "#ffb59d",
+                        "on-primary-fixed": "#001c38",
+                        "on-tertiary-container": "#b87b5a",
+                        "secondary-container": "#fe6a34",
+                        "error-container": "#ffdad6",
+                        "surface": "#faf9fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Outfit"],
+                        "label-caps": ["Outfit"],
+                        "display-lg": ["Outfit"],
+                        "headline-md": ["Outfit"],
+                        "display-lg-mobile": ["Outfit"],
+                        "body-md": ["Outfit"],
+                        "body-lg": ["Outfit"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 40px 100px -20px rgba(0, 27, 53, 0.05);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #001B35 0%, #ab3500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf9fc;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #001B35;
+            border-radius: 10px;
+        }
+        .journey-line::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #001B35 0%, #fe6a34 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-culinary-amber/30 overflow-x-hidden">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full bg-glass-fill backdrop-blur-md border-b border-white/20 shadow-sm shadow-ocean-deep/5 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">FLOREN</div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="text-secondary font-bold border-b-2 border-secondary font-label-caps text-label-caps" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#showcase">Showcase</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#journey">Journey</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-white px-6 py-3 rounded-full font-label-caps text-label-caps hover:scale-105 active:scale-95 transition-all shadow-lg shadow-ocean-deep/10">Hire Chef</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="home">
+<div class="grid md:grid-cols-2 gap-stack-lg items-center w-full">
+<div class="space-y-stack-md order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-stack-sm">Aspiring Cruise Ship Chef &amp; Web Enthusiast</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-ocean-deep leading-tight">
+                        Crafting <span class="text-gradient">Flavors</span>,<br/>Architecting <span class="text-gradient">Code</span>.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        A high school senior blending the discipline of high-end culinary arts with the precision of modern web development. Pursuing a horizon of luxury maritime hospitality.
+                    </p>
+<div class="flex flex-wrap gap-stack-md pt-4">
+<a class="bg-ocean-deep text-white px-8 py-4 rounded-full font-label-caps text-label-caps hover:bg-secondary transition-colors inline-flex items-center gap-2" href="#showcase">
+                            View Portfolio <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="glass-card px-8 py-4 rounded-full font-label-caps text-label-caps text-ocean-deep border-ocean-deep/10 hover:bg-white transition-colors" href="#contact">
+                            Get In Touch
+                        </a>
+</div>
+</div>
+<div class="order-1 md:order-2 relative flex justify-center items-center h-[500px]">
+<div class="absolute inset-0 bg-gradient-to-tr from-ocean-deep/10 to-secondary/10 rounded-full blur-3xl opacity-50 scale-75"></div>
+<div class="relative w-full max-w-md aspect-square rounded-3xl overflow-hidden glass-card p-4 rotate-3 hover:rotate-0 transition-transform duration-500 group shadow-2xl">
+<img class="w-full h-full object-cover rounded-2xl grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A professional studio portrait of a young, ambitious chef wearing a clean white double-breasted chef's jacket. The background is a minimalist, softly lit kitchen environment with cool blue navy and warm orange ambient lighting. The style is editorial and high-end, reflecting a luxury cruise line aesthetic. The lighting is crisp and modern, emphasizing professional excellence and youthful passion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3NCUeMSmSw87me4JupyCuH0KLc3KNt89w6ocrrFz6fyFyk1F9BC_KbUXec2DHPUw0MR_gm66y2hJ-VaQoAym133YSTVgzfJZhuVY-a8kvHy35Tg6GeID49puHaUA8_xaYa4GXJtQOTSos_Rgsc0ZsCLlm4PShR_8a6p8EqgPs6iP2lvzIuA8jqkKbM7CLiwV41UwNAf58jvy_9_DzEVXRxFRLnKC69CsO--b6lXXJUWyg-yagA9-qn75cP2ri4Jp7jmpLISjo4s24"/>
+<div class="absolute bottom-8 right-8 bg-culinary-amber p-4 rounded-xl shadow-xl -rotate-6 group-hover:rotate-0 transition-transform">
+<span class="material-symbols-outlined text-white text-4xl" data-weight="fill">restaurant</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="about">
+<div class="flex flex-col md:flex-row gap-stack-lg">
+<div class="md:w-1/3">
+<h2 class="font-headline-md text-headline-md text-ocean-deep">Culinary Passion meets Technical Curiosity</h2>
+<div class="h-1 w-20 bg-secondary mt-stack-sm"></div>
+</div>
+<div class="md:w-2/3 space-y-stack-md">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        My journey began in a high school home economics lab, where I discovered that cooking is as much an algorithm as it is an art. While my peers saw a recipe, I saw a logic flow. This realization sparked a dual passion: the fast-paced, disciplined environment of a professional kitchen and the creative, problem-solving world of front-end development.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Currently focusing on finishing my senior year, I spend my mornings perfecting knife skills and my evenings mastering React. My ultimate goal is to bridge these worlds—bringing digital innovation to the luxury cruise industry, where nautical excellence meets world-class dining.
+                    </p>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-stack-md pt-stack-lg">
+<div class="glass-card p-6 rounded-2xl">
+<h4 class="font-display-lg text-headline-md text-secondary mb-2">12+</h4>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Culinary Certs</p>
+</div>
+<div class="glass-card p-6 rounded-2xl">
+<h4 class="font-display-lg text-headline-md text-ocean-deep mb-2">5+</h4>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Live Projects</p>
+</div>
+<div class="glass-card p-6 rounded-2xl col-span-2 md:col-span-1">
+<h4 class="font-display-lg text-headline-md text-culinary-amber mb-2">100%</h4>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Dedication</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap bg-ocean-deep text-white overflow-hidden" id="skills">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="mb-stack-lg text-center">
+<span class="font-label-caps text-label-caps text-culinary-amber uppercase tracking-widest">Expertise</span>
+<h2 class="font-display-lg-mobile md:font-headline-md text-headline-md mt-2">Specialized Skillset</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-20">
+<!-- Culinary Column -->
+<div class="space-y-stack-lg">
+<div class="flex items-center gap-4 mb-stack-md">
+<span class="material-symbols-outlined text-culinary-amber text-4xl">skillet</span>
+<h3 class="font-headline-sm text-headline-sm">Culinary Arts</h3>
+</div>
+<div class="space-y-stack-md">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">Food Prep &amp; Knife Skills</span>
+<span class="font-label-caps text-label-caps">90%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-culinary-amber rounded-full" style="width: 90%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">Kitchen Hygiene (HACCP)</span>
+<span class="font-label-caps text-label-caps">95%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-culinary-amber rounded-full" style="width: 95%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">Teamwork &amp; Communication</span>
+<span class="font-label-caps text-label-caps">85%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-culinary-amber rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">Creative Recipe Development</span>
+<span class="font-label-caps text-label-caps">80%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-culinary-amber rounded-full" style="width: 80%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Technical Column -->
+<div class="space-y-stack-lg">
+<div class="flex items-center gap-4 mb-stack-md">
+<span class="material-symbols-outlined text-secondary text-4xl">code</span>
+<h3 class="font-headline-sm text-headline-sm">Web Technology</h3>
+</div>
+<div class="space-y-stack-md">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">HTML5 Semantic Structure</span>
+<span class="font-label-caps text-label-caps">85%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">Modern CSS &amp; Tailwind</span>
+<span class="font-label-caps text-label-caps">90%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 90%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">Responsive Design Patterns</span>
+<span class="font-label-caps text-label-caps">80%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps">JavaScript (ES6+)</span>
+<span class="font-label-caps text-label-caps">65%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Showcase Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="showcase">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Portfolio</span>
+<h2 class="font-headline-md text-headline-md text-ocean-deep mt-2">Learning Showcase</h2>
+</div>
+<div class="flex gap-4">
+<button class="p-4 rounded-full border border-outline-variant hover:bg-ocean-deep hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-4 rounded-full border border-outline-variant hover:bg-ocean-deep hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-stack-lg">
+<!-- Project 1 -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-fidelity website layout for a gourmet restaurant landing page. The design features elegant serif typography, high-resolution food photography of a seared scallop dish, and a sophisticated navy and gold color scheme. The interface is clean, minimalist, and perfectly aligned with luxury branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1jUT22yaniH4GiDX8Iv2TyX8LtYqUTKmuv2oedWKH-YBbxkeP77lkqiS6KQc1kQW7IcekujRVHpnIMRTJkrTw4qU6wzGJ7Tc6Or2pBjNeqI4RiFnBPeId2w0C38ktzAXT-JRDt7w1ayoSsnUplQmNz6ilkPLn3Feb45mF-EXBl9GJCQHvSKFHy1Lr45kXKT-0YkBs0AUxcr0K6zyeEr9ik2MwToJi-WLD0giDKFlygk1EbLkc2ov2xhoyEl0XhOS_5scgOTz42-t7"/>
+<div class="absolute top-4 right-4 bg-culinary-amber text-white px-3 py-1 rounded-full font-label-caps text-[10px]">WEB DESIGN</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-ocean-deep mb-2">Gourmet Landing Page</h3>
+<p class="text-on-surface-variant font-body-md mb-6">A luxury dining interface exploring high-end culinary presentation through digital grids.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-sea-foam rounded-full text-[10px] font-label-caps">TAILWIND</span>
+<span class="px-3 py-1 bg-sea-foam rounded-full text-[10px] font-label-caps">HTML5</span>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A complex software dashboard designed for a professional kitchen executive chef. The UI includes clean data visualizations for inventory management, food cost tracking, and staff scheduling. The aesthetic is dark-mode inspired with deep navy backgrounds and bright orange highlights for critical alerts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyTFoqUq_gO-mXX0N9Mgk9qSOzG_Hf3AjilQd0jIUi4MKaCVzZUAv-jkgR2xa3K6fQJox7E8UFHf_nBlo7ZzJGBezs3OO8Q6SeGoIZnxh0x9wvCpPNB2y9KRBrVq0SB6r8-oiyWDOLdwRx1HA4DD4NuLHdloYebt1q0H5kLoHEdl5dIOPDAkg41NnSlqvABEQUjIfwy8f3zXAZDyZO35jZ44UPIMzIpOS3CQlbCLrKpcjLCty1n4IWU08m8D4GcljzKHMdVoMkjP7n"/>
+<div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full font-label-caps text-[10px]">UX/UI</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-ocean-deep mb-2">Chef's Dashboard</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Interactive inventory management concept designed for high-volume kitchen efficiency.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-sea-foam rounded-full text-[10px] font-label-caps">CSS GRID</span>
+<span class="px-3 py-1 bg-sea-foam rounded-full text-[10px] font-label-caps">INTERACTIVE</span>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A personal portfolio website design with a nautical theme. The layout features subtle wave patterns, a color palette of deep sea blue and coral orange, and professional typography. The design includes sections for career milestones and a gallery of culinary achievements, reflecting a maritime professional identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT95KZwyigR2wI1VqXooGxmFfexcIA5RS2Sr1z1kKvIzYz8L83_48E7wNLaPtmGA7VqSXhmSncJmV5crD8-OMWdndAFJ4gqEkkwwVXStawlG5gT7AB6i7m0seNJEs79TGzZ0WqRvoYgvPfE7W1XKOuh3ecUqVrmTPhKpFFq_3kTfUCJlwNwhT4ES4MktFQR69-G2c1WiPPTDp-cruNbNzxk2_X-NxHtsreSCs8oLF9T9-Tj5pPEByXEBsAs-LTnD4Pp9eYt048o4Ou"/>
+<div class="absolute top-4 right-4 bg-ocean-deep text-white px-3 py-1 rounded-full font-label-caps text-[10px]">CASE STUDY</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-ocean-deep mb-2">Oceanic Portfolio</h3>
+<p class="text-on-surface-variant font-body-md mb-6">A specialized portfolio framework built to highlight the unique intersection of sea and salt.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-sea-foam rounded-full text-[10px] font-label-caps">MOBILE-FIRST</span>
+<span class="px-3 py-1 bg-sea-foam rounded-full text-[10px] font-label-caps">SEMANTIC</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Journey Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="journey">
+<div class="text-center mb-stack-lg">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Milestones</span>
+<h2 class="font-headline-md text-headline-md text-ocean-deep mt-2">The Learning Journey</h2>
+</div>
+<div class="relative max-w-3xl mx-auto pl-8 journey-line">
+<!-- Step 1 -->
+<div class="mb-16 relative">
+<div class="absolute -left-[41px] top-0 w-4 h-4 rounded-full bg-ocean-deep border-4 border-surface"></div>
+<div>
+<span class="font-label-caps text-label-caps text-secondary">SPRING 2023</span>
+<h3 class="font-headline-sm text-headline-sm text-ocean-deep mb-2">First Lines of Code</h3>
+<p class="text-on-surface-variant font-body-md">Discovered HTML/CSS and built a basic recipe database to organize family culinary secrets.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="mb-16 relative">
+<div class="absolute -left-[41px] top-0 w-4 h-4 rounded-full bg-ocean-deep border-4 border-surface"></div>
+<div>
+<span class="font-label-caps text-label-caps text-secondary">AUTUMN 2023</span>
+<h3 class="font-headline-sm text-headline-sm text-ocean-deep mb-2">Advanced Culinary Workshop</h3>
+<p class="text-on-surface-variant font-body-md">Completed a professional kitchen intensive, mastering classic French techniques and station prep.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="mb-16 relative">
+<div class="absolute -left-[41px] top-0 w-4 h-4 rounded-full bg-ocean-deep border-4 border-surface"></div>
+<div>
+<span class="font-label-caps text-label-caps text-secondary">PRESENT DAY</span>
+<h3 class="font-headline-sm text-headline-sm text-ocean-deep mb-2">Portfolio v2.0 Launch</h3>
+<p class="text-on-surface-variant font-body-md">Integrating advanced UI design concepts with a focused career path toward maritime excellence.</p>
+</div>
+</div>
+<!-- Future -->
+<div class="relative">
+<div class="absolute -left-[41px] top-0 w-4 h-4 rounded-full bg-culinary-amber border-4 border-surface animate-pulse"></div>
+<div class="glass-card p-8 rounded-2xl border-l-4 border-l-culinary-amber">
+<span class="font-label-caps text-label-caps text-culinary-amber">FUTURE GOALS</span>
+<ul class="mt-4 space-y-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Professional Culinary Arts Degree</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> STCW Maritime Certification</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Full-Stack JavaScript Proficiency</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> International Cruise Placement</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto mb-20" id="contact">
+<div class="glass-card p-12 md:p-20 rounded-[40px] text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-ocean-deep/5 rounded-full blur-3xl -ml-32 -mb-32"></div>
+<h2 class="font-display-lg-mobile md:font-headline-md text-headline-md text-ocean-deep mb-stack-md">Ready to set sail?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-2xl mx-auto">
+                    I'm currently looking for internships and entry-level positions in professional kitchens and junior developer roles. Let's build something exceptional together.
+                </p>
+<div class="flex flex-col md:flex-row justify-center items-center gap-stack-lg">
+<a class="group flex flex-col items-center" href="mailto:hello@floren.com">
+<div class="w-16 h-16 rounded-full bg-sea-foam flex items-center justify-center mb-3 group-hover:bg-ocean-deep group-hover:text-white transition-all">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<span class="font-label-caps text-label-caps">Email Me</span>
+</a>
+<a class="group flex flex-col items-center" href="#">
+<div class="w-16 h-16 rounded-full bg-sea-foam flex items-center justify-center mb-3 group-hover:bg-ocean-deep group-hover:text-white transition-all">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<span class="font-label-caps text-label-caps">GitHub</span>
+</a>
+<a class="group flex flex-col items-center" href="#">
+<div class="w-16 h-16 rounded-full bg-sea-foam flex items-center justify-center mb-3 group-hover:bg-ocean-deep group-hover:text-white transition-all">
+<span class="material-symbols-outlined">camera</span>
+</div>
+<span class="font-label-caps text-label-caps">Instagram</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-ocean-deep dark:bg-primary border-t border-outline/20">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-stack-md w-full py-stack-lg">
+<div class="font-headline-sm text-headline-sm font-bold text-culinary-amber">FLOREN</div>
+<div class="font-body-md text-body-md text-sea-foam dark:text-primary-fixed">
+                © 2024 Floren. Nautical Excellence in Culinary &amp; Code.
+            </div>
+<div class="flex gap-stack-md">
+<a class="text-surface-variant/60 hover:text-white transition-colors font-label-caps text-label-caps uppercase" href="#">LinkedIn</a>
+<a class="text-surface-variant/60 hover:text-white transition-colors font-label-caps text-label-caps uppercase" href="#">GitHub</a>
+<a class="text-surface-variant/60 hover:text-white transition-colors font-label-caps text-label-caps uppercase" href="#">Instagram</a>
+<a class="text-surface-variant/60 hover:text-white transition-colors font-label-caps text-label-caps uppercase" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
